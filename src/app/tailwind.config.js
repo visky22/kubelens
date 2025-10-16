@@ -7,6 +7,14 @@ export default {
   darkMode: 'class',
   theme: {
     extend: {
+      height: {
+        30: "7.5rem",
+      },
+      spacing: {
+        30: "7.5rem",
+        38: "9.5rem",
+        58: "14.5rem",
+      },
       colors: {
         primary: {
           50: '#f0f1ff',   // Very light purple-blue

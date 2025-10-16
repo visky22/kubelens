@@ -1,6 +1,5 @@
 import { createBrowserRouter } from "react-router-dom";
-
-import App from "../App";
+import AppNew from "../AppNew";
 import RequireEnabledCluster from "../components/shared/RequireEnabledCluster";
 import ClusterManagement from "../pages/ClusterManagement";
 import ClusterOverview from "../pages/ClusterOverview";
@@ -122,9 +121,9 @@ const generateResourceRoutes = (resources: any[]) => {
 const routes = [
   {
     path: "/",
-    element: <App />,
+    element: <AppNew />,
     children: [
-      {
+      { 
         index: true,
         element: <Dashboard />,
       },
